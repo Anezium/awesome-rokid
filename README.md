@@ -251,6 +251,7 @@ Official platform, documentation, tooling, and examples for building AIUI agents
 
 | Project | Type | What it does | Link |
 | --- | --- | --- | --- |
+| `Rokid Checkers` | `Glasses Game` | Single-player American checkers with three difficulty levels, swipe or on-device English voice controls, and three undos per Easy match. | [Repo](https://github.com/error0327/rokid-checkers) |
 | `Apsis Warp Lab` | `RG-series Experiment · Closed Source` | Audio-reactive starfield/cockpit with IMU orientation and parallax for compatible RG-series glasses; signed Community Preview APK, local audio processing, and private application source. | [Repo](https://github.com/ridderek/Apsis-Warp-Releases) · [APKs](https://github.com/ridderek/Apsis-Warp-Releases/releases) |
 | `OpenSQZ Glass / OpenGlass` | `Rokid Sensor App + Local Runtime` | Research platform with a real Rokid Android camera/audio collector, nearby-host multimodal inference, live session recording/replay, and open sensing/runtime resources. | [Repo](https://github.com/OpenSQZ/OpenGlass) |
 | `Rokid Terminator HUD` | `RG Glasses Sci-fi Demo` | Camera2 face-tracking and IMU sci-fi HUD tested on RG-glasses/Android 12; scan dossiers and map coordinates are fictional visual effects, not identification or GPS. | [Repo](https://github.com/oldmelnick-afk/rokid-terminator-hud) · [APKs](https://github.com/oldmelnick-afk/rokid-terminator-hud/releases) |
