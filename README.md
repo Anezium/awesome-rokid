@@ -184,6 +184,8 @@ Official platform, documentation, tooling, and examples for building AIUI agents
 
 | Project | Type | What it does | Link |
 | --- | --- | --- | --- |
+| `DepthSnap` | `Browser Tool` | Free browser-based 2D → 3D SBS converter for photos and video; the depth pass runs locally in the tab (no upload, no account) and the half-SBS output plays on Rokid glasses alongside Quest/Pico. | [Site](https://depthsnap.com/) · [Rokid guide](https://depthsnap.com/devices/rokid/) |
+
 | `Quran for Rokid Glasses` | `Glasses App` | Offline Madinah Hafs reader with all 604 printed pages, silent auto-scroll, and on-device recitation following. | [Repo](https://github.com/error0327/rokid-quran) · [Releases](https://github.com/error0327/rokid-quran/releases) |
 | `Rokid Phone Mirroring` | `Phone + Glasses` | Encrypted local-network Android screen/app mirroring with H.264 decoding, zoom/pan, pointer controls, and an extended workspace; sustained playback is documented on RG-glasses with a Galaxy S25. | [Repo](https://github.com/pcoronaf/Rockid-mirror) · [APKs (CI snapshot)](https://github.com/Anezium/RokidBrew-Registry/releases/tag/rokid-phone-mirroring-ci-769b216) · [Upstream CI](https://github.com/pcoronaf/Rockid-mirror/actions) |
 | `RokidLab` | `Phone Companion + Bundled Glasses App` | Android control center for Rokid glasses with AI voice/vision, RokidBrew app management, two-way mirroring, files, ADB/shell tools, and Bluetooth HID; bundles the RokidLink glasses helper. | [Repo](https://github.com/mdloverm/RokidLab) · [APKs](https://github.com/mdloverm/RokidLab/releases) |
