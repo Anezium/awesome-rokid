@@ -8,7 +8,7 @@
   <img src="https://img.shields.io/badge/platform-Rokid%20Glasses-0f1514?style=for-the-badge" alt="Platform: Rokid Glasses" />
   <img src="https://img.shields.io/badge/focus-Apps%20%7C%20Tools%20%7C%20AI-1d7f5f?style=for-the-badge" alt="Focus: Apps, Tools, AI" />
   <img src="https://img.shields.io/badge/status-Community%20Curated-cfe8d6?style=for-the-badge" alt="Status: Community Curated" />
-  <img src="https://img.shields.io/badge/projects-50+-8b5cf6?style=for-the-badge" alt="50+ Projects" />
+  <img src="https://img.shields.io/badge/entries-250+-8b5cf6?style=for-the-badge" alt="250+ Entries" />
 </p>
 
 <p align="center">
@@ -63,6 +63,9 @@ Projects listed here should match at least one of these:
 
 | Project | Type | What it does | Link |
 | --- | --- | --- | --- |
+| `RokidMuse` | `RV101 App` | Standalone native Meta Muse client for RV101 with BLE pairing, animated pixel avatar, Japanese captions and optional external TTS. | [Repo](https://github.com/takemako/rokid-muse) |
+| `Rokid-Coder` | `Phone + Glasses + Mac` | Claude Code and Codex session updates, questions and approvals on the glasses via an Android phone bridge and macOS helper; Windows support is planned. | [Repo](https://github.com/debasishdebs/Rokid-Coder) |
+| `Chronos Rokid Relay` | `Glass3 + iOS / macOS` | Spatial-memory research sample that exports encrypted object observations from Glass3 for local question answering on an iPhone or Mac; targets Glass3, not confirmed for RV101. | [Repo](https://github.com/AtomGradient/chronos-rokid-relay) |
 | `BayBin` | `Phone + Glasses` | Waste-sorting assistant that sends a Rokid RG camera photo to an Android phone and Qwen, then displays bin guidance on the HUD using city-specific rules for Cupertino and San Jose. | [Repo](https://github.com/DDZYL/baybin) |
 | `Lip-reading Glasses App` | `Phone + Glasses + Backend` | Rokid companion that records glasses video, transfers it to a phone for backend lip-reading recognition, and returns the result to the HUD and TTS; requires a separate lip-reading backend. | [Repo](https://github.com/Prorroues/lip-reading-glasses-app) |
 | `AssistBridge` | `Phone + Glasses` | Relays visible Gemini or Google Assistant answers from an Android phone to a Rokid glasses HUD using Accessibility capture and Global Hi Rokid CXR-L. | [Repo](https://github.com/Anezium/AssistBridge) |
@@ -99,6 +102,14 @@ AIUI projects that run as Rokid/Lingzhu `.aix` agents or help build and debug th
 
 | Project | Type | What it does | Link |
 | --- | --- | --- | --- |
+| `Orca Glasses` | `AIUI Client + Desktop` | Experimental Orca coding-chat client with QR pairing, chat browsing and voice replies; LAN pairing tested on RG, but live speech still needs hardware validation. | [Repo](https://github.com/yodaos-project/orca-glasses) |
+| `Prism` | `AIUI Client + Desktop Hub` | Remote coding-agent sessions, streamed messages, approvals, voice input, quota widgets and model controls through Prism Hub and its agent plugins. | [Repo](https://github.com/prism-rokid/prism-aiui) |
+| `TaskLens` | `AIUI Prototype + Backend` | Real-world task copilot with visual verification, goal-driven planning, replanning and a local backend/demo; benchmark results are not physical-glasses validation. | [Repo](https://github.com/NaIWaniubi/tasklens) |
+| `GlassMail` | `AIUI + Local Android Service` | Voice-driven email drafting, review and sending from the glasses using a configured SMTP account and AI provider; requires explicit user confirmation. | [Repo](https://github.com/PYCST-DDZYL/glassmail) |
+| `Hermes-Rokid` | `AIUI + Self-hosted Gateway` | Voice and vision client for Hermes Agent with QR pairing, WebSocket gateway, HUD responses and optional spoken replies. | [Repo](https://github.com/KevinZou931206/Hermes-Rokid) |
+| `LabelLens` | `AIUI App` | Reads clothing care labels and hang tags to show laundry guidance or garment-maintenance considerations; distributed as an AIUI Studio project. | [Repo](https://github.com/yanieyanson/rokid-labellens) |
+| `Kavi` | `AIUI Voice Assistant` | Voice assistant for connected apps, calendar-related tasks and contacts with short HUD cards and spoken replies. | [Repo](https://github.com/zrg-team/rokid-personal-assistant) |
+| `SkyMate` | `AIUI App` | Voice-first astronomy assistant that uses location and sky data to answer questions about visible celestial objects. | [Repo](https://github.com/catcatcat23/my-aiui-chat-agent) |
 | `Rokid Muse AIUI` | `AIUI App + BLE Pairing` | Experimental Meta Muse integration with voice input, streaming Markdown replies, an animated pixel avatar, and native BLE pairing; requires a Muse SDK token and Rokid phone connection, with broader device compatibility still being tested. | [Repo](https://github.com/Eis4TY/rokid-muse-aiui) |
 | `NFL Live` | `AIUI App` | Read-only NFL scores, schedules, AFC/NFC standings, and quarter-by-quarter details from ESPN public feeds, with four interface languages; physical glasses testing remains pending. | [Repo](https://github.com/BreezeLife/AIUI-NFLLive) · [AIX](https://raw.githubusercontent.com/BreezeLife/AIUI-NFLLive/main/artifacts/nfl-live-en-ja-ko-zh.aix) |
 | `AIR WX` | `AIUI App` | Airport METAR/TAF viewer using NOAA AviationWeather.gov, nearby stations, and custom ICAO lists; physical glasses compatibility remains unconfirmed, and it is not an approved flight-briefing system. | [Repo](https://github.com/BreezeLife/AIUI-AirportWeather) · [AIX](https://raw.githubusercontent.com/BreezeLife/AIUI-AirportWeather/main/artifacts/air-wx-en-ja-ko-zh.aix) |
@@ -127,6 +138,14 @@ Official platform, documentation, tooling, and examples for building AIUI agents
 
 | Project | Type | What it does | Link |
 | --- | --- | --- | --- |
+| `AIUI Canvas Boost` | `JavaScript Library` | Offline Canvas 2D frame scheduler with double buffering, static-layer caching, batched lines and input-priority redraws. | [Repo](https://github.com/1977744311/aiui-canvas-boost) |
+| `Rokid Head Pointer` | `AIUI Library` | Head-rotation cursor toolkit with target detection, manual confirmation and optional dwell selection for AIUI pages. | [Repo](https://github.com/zcorw/rokid-head-pointer) |
+| `Awesome AIUI` | `Curated Resources` | Official AIUI ecosystem directory of community apps, agents, development tools and examples. | [Repo](https://github.com/yodaos-project/awesome-aiui) |
+| `InkLab` | `AIUI Debugging Tool` | Local workbench for comparing real Ink engine versions, simulating device capabilities, hot reload and scripted screenshot regression tests. | [Repo](https://github.com/1977744311/inklab) |
+| `AIUI MCPKit` | `Developer Toolkit` | Tools for building interactive MCP apps with AIUI pages, an Ink WebAssembly renderer and an MCP server packaged as a plugin. | [Repo](https://github.com/yodaos-project/aiui-mcpkit) |
+| `Rokid AIUI Agent Skill` | `Agent Skill` | Community coding-agent skill for creating, validating, previewing and packaging AIUI apps, including an example project. | [Repo](https://github.com/BreezeLife/rokid-aiui-agent-skill) |
+| `AIUI Immersive 3DoF` | `Agent Skill + Starter` | Developer skill and starter for rotation-tracked spatial AIUI scenes with head tracking and temple gestures. | [Repo](https://github.com/EazyLee30/aiui-immersive-3dof) |
+| `Rokid EverMind Skills` | `SDK + Agent Skill` | Reusable JavaScript SDK for EverOS long-term memory in AIUI apps, with Rokid SDK integration guidance and examples. | [Repo](https://github.com/EasonZhu1997/Rokid-EverMind-Skills) |
 | `AIX` | `Package Format + CLI` | AI agent package format and CLI for checking, inspecting, previewing, packing, signing, and installing interactive .aix agents on Rokid glasses through ADB. | [Repo](https://github.com/yodaos-project/aix) |
 | `AIUI Studio (Global)` | `Platform` | Global Rizon / AIUI Studio web platform for creating and managing AIUI spaces and agents. | [Site](https://aiui-global.rokid.com/space) |
 | `AIUI Studio Changelog` | `Changelog` | Official changelog for the global AIUI Studio platform. | [Docs](https://rokid.yuque.com/ub8h5n/bkz4ul/ig3voxgii51bxlh1?singleDoc) |
@@ -143,6 +162,9 @@ Official platform, documentation, tooling, and examples for building AIUI agents
 
 | Project | Type | What it does | Link |
 | --- | --- | --- | --- |
+| `Talk Prompter` | `Glasses App` | Japanese-Korean speech translation and suggested replies with Hangul pronunciation guidance using Gemini. | [Repo](https://github.com/Heidrich11/talk_prompter) |
+| `Balni Translator` | `Phone + Glasses Prototype` | Two-way Korean translation to and from 14 supported languages via Bluetooth SPP and a dedicated HUD; some hardware/API flows remain unverified. | [Repo](https://github.com/ssil247-boop/balni-translator) |
+| `Subtext` | `Glasses + Backend Prototype` | Presentation coaching that shows short cues from the user's own slides when they stall, with timing and optional teammate notes via Telegram. | [Repo](https://github.com/abhijandyala/Subtext_Rokid) |
 | `AccuNote` | `Android / iOS + Glasses · Commercial` | Records with the Rokid glasses microphone, displays live captions with a captions-only mode, and saves glasses photos as recording marks; free plan with optional paid subscriptions. | [Google Play](https://play.google.com/store/apps/details?id=ai.accunote.accunote) · [App Store](https://apps.apple.com/jp/app/id6782253686) |
 | `EchoLens` | `Phone + Glasses Accessibility Prototype` | Live captions with speaker separation for deaf and hard-of-hearing shop staff, plus order cards, customer-facing text, menu Q&A, and local sound alerts; requires personal service credentials, with hardware compatibility still to confirm. | [Repo](https://github.com/alextangson/echolens) |
 | `Rokid Project / Speak Translate` | `YodaOS-Sprite AIUI Apps` | Korean speech-to-English, Chinese, or French translation for display-equipped Rokid glasses, with Korean menus and an optional Hangul reading aid for French; speech, translation, and physical controls remain unverified on real glasses. | [Repo](https://github.com/Bluear7878/Rokid_project) |
@@ -165,6 +187,9 @@ Official platform, documentation, tooling, and examples for building AIUI agents
 
 | Project | Type | What it does | Link |
 | --- | --- | --- | --- |
+| `Tesla HUD` | `Glasses App Prototype` | Standalone read-only Tesla speed and battery HUD over BLE without a phone or cloud account; the vehicle display remains primary. | [Repo](https://github.com/ShaBP/rokid-tesla-hud) |
+| `CES Navigator` | `AIUI Navigation Kit` | CES booth search and indoor route-planning source kit with floorplan data and routing logic; targets AIUI 0.21.1. | [Repo](https://github.com/View-Vitality-Inc/rokid-ces-navigator) |
+| `Rokid × Agora Seoul Guide` | `AIUI Travel Guide` | Voice travel guide prototype for Seoul with live captions and camera-based questions about signs and menus. | [Repo](https://github.com/shczhen/rokid-agora-seoul-guide) |
 | `Peak Now` | `AIUI App (Preview)` | Nearby mountain names, approximate bearings, straight-line distances, and elevations from OpenStreetMap, with offline area caching and four languages; direction sensing and physical glasses behavior still need validation. | [Repo](https://github.com/BreezeLife/AIUI-PeakNow) · [AIX preview](https://github.com/BreezeLife/AIUI-PeakNow/releases/tag/v1.0.0-preview.1) |
 | `RideFlux` | `RV101 + Phone Mobility HUD` | Electric-unicycle BLE dashboard with speed, battery, temperature, alerts, trip recording, and a Rokid HUD; developed and tested with RV101 and a Begode A2. | [Repo](https://github.com/zero2005x/RideFlux) · [APKs](https://github.com/zero2005x/RideFlux/releases) |
 | `VESC HUD` | `Mobility HUD` | Read-only HUD for Rokid AI Glasses that shows speed, battery, duty cycle, and estimated range from VESC boards over BLE. | [Repo](https://github.com/ShaBP/rokid-vesc-hud) · [Releases](https://github.com/ShaBP/rokid-vesc-hud/releases) |
@@ -184,6 +209,18 @@ Official platform, documentation, tooling, and examples for building AIUI agents
 
 | Project | Type | What it does | Link |
 | --- | --- | --- | --- |
+| `RokidLightmeter` | `Glasses App` | Offline reflected-light photography exposure reference using Camera2; author reports Rokid testing, but readings require calibration. | [Repo](https://github.com/NNYTKHJ/Lightmeter-for-Rokidglasses) |
+| `Rokid Home` | `RV101 Launcher` | Lightweight Kotlin launcher with a text-first monochrome HUD, designed to run alongside the original Sprite home. | [Repo](https://github.com/longmin1996/rokid-launcher) |
+| `Rokid Video Broadcast` | `Phone + Glasses` | Wi-Fi H.264 and PCM streaming, Android preview, local MP4 recording, WebRTC WHIP broadcasting and remote HUD annotations. | [Repo](https://github.com/jimmie-lai-octoreach/Rokid-Video-Broadcast) |
+| `Rokid Glasses Capture` | `Phone + Glasses` | Synchronized video, microphone and accelerometer/gyroscope collection with phone-side playback and export; needs official SDK dependencies. | [Repo](https://github.com/zhangshenxin618/rokid-glasses-capture) |
+| `RokidPad / RokidEmber` | `RV101 App` | Japanese note editor and Ember room client with Bluetooth keyboard input, offline kana-kanji conversion and document history. | [Repo](https://github.com/toya-mimura/RokidPad) |
+| `Lens Navigator` | `Glasses Browser` | Standalone web browser with head-controlled pointer, touchpad navigation, local dictation and transparent reading mode. | [Repo](https://github.com/error0327/rokid-browser) |
+| `Advance Settings` | `Glasses Utility` | Touchpad-friendly menu for accessing Android system settings and developer options on display-equipped Rokid AI glasses. | [Repo](https://github.com/error0327/rokid-settings) |
+| `Rokid-Tools` | `Glasses Utility` | Standalone RG-glasses utility with Android settings shortcuts, Wi-Fi ADB access and device diagnostics. | [Repo](https://github.com/remorerus/Rokid-Tools) |
+| `Balni R08 Ring` | `Glasses + Phone` | Korean R08 ring control utility with BLE pairing, remappable gestures and phone bridge; incorporates approaches from existing open-source Rokid projects. | [Repo](https://github.com/ssil247-boop/balni-r08-ring) |
+| `Photo Delete AIUI` | `AIUI + Local DCIM Bridge` | Voice and temple-gesture browsing, playback and deletion of glasses photos/videos; requires a separate local storage bridge with file-access permission. | [Repo](https://github.com/osagem/photodelaiuiagent) |
+| `Rokid Daily Scripture` | `AIUI + Backend` | Chinese/Japanese daily scripture and Bible reading agent with reading history and a self-hostable Cloudflare Worker backend using user-supplied texts. | [Repo](https://github.com/zcorw/rokid-daily-scripture) |
+| `Rokid Max 2 Spatial Desktop` | `Max 2 + Windows` | Three-screen virtual desktop viewer with head-tracked spatial layout and independently managed Windows virtual displays; targets Max 2, not RV101. | [Repo](https://github.com/aulawei-ops/Rokid-Max2-Spatial-Desktop) |
 | `Quran for Rokid Glasses` | `Glasses App` | Offline Madinah Hafs reader with all 604 printed pages, silent auto-scroll, and on-device recitation following. | [Repo](https://github.com/error0327/rokid-quran) · [Releases](https://github.com/error0327/rokid-quran/releases) |
 | `Rokid Phone Mirroring` | `Phone + Glasses` | Encrypted local-network Android screen/app mirroring with H.264 decoding, zoom/pan, pointer controls, and an extended workspace; sustained playback is documented on RG-glasses with a Galaxy S25. | [Repo](https://github.com/pcoronaf/Rockid-mirror) · [APKs (CI snapshot)](https://github.com/Anezium/RokidBrew-Registry/releases/tag/rokid-phone-mirroring-ci-769b216) · [Upstream CI](https://github.com/pcoronaf/Rockid-mirror/actions) |
 | `RokidLab` | `Phone Companion + Bundled Glasses App` | Android control center for Rokid glasses with AI voice/vision, RokidBrew app management, two-way mirroring, files, ADB/shell tools, and Bluetooth HID; bundles the RokidLink glasses helper. | [Repo](https://github.com/mdloverm/RokidLab) · [APKs](https://github.com/mdloverm/RokidLab/releases) |
@@ -257,6 +294,13 @@ Official platform, documentation, tooling, and examples for building AIUI agents
 
 | Project | Type | What it does | Link |
 | --- | --- | --- | --- |
+| `Rokid Sokoban` | `AIUI Game` | Fifteen-level block-pushing puzzle game with head-motion and voice controls, progress saving and automatic recentering. | [Repo](https://github.com/xiongwenhao112/rokid-sokoban) |
+| `Japanese Coach` | `AIUI Learning App` | Camera-based Japanese vocabulary learning agent with dictionary-backed word cards and pronunciation; physical-device validation varies by feature. | [Repo](https://github.com/xiongwenhao112/aiui-japanese-coach) |
+| `GrabLingo` | `AIUI Learning Game` | English learning game with spoken real-world tasks, camera-based visual verification and progressively harder challenges. | [Repo](https://github.com/cnYui/GrabLingo) |
+| `Kaoyan Flashcards` | `AIUI Learning App` | Offline gesture-controlled Chinese postgraduate entrance exam study cards across English, maths, politics and computing. | [Repo](https://github.com/TO10233/kaoyan-flashcards) |
+| `Rokidgym` | `AIUI Fitness App` | Guided exercise routines with animated movement examples, timers, training history and optional AI workout planning. | [Repo](https://github.com/catbobyman/rokidgym) |
+| `AIUI Sports Agents` | `AIUI Sports Apps` | Monorepo for separate running, cycling and indoor-rowing agents with a shared project hub; hardware and publishing status vary by agent. | [Repo](https://github.com/EasonZhu1997/AIUI-Sports-Agents) |
+| `AIUI Head-Controlled Pinball` | `AIUI Game` | Lightweight 2D pinball-style game with head-motion charging and release, touchpad fallback and locally tested game logic. | [Repo](https://github.com/andaoking/aiui-pinball) |
 | `Rokid Checkers` | `Glasses Game` | Single-player American checkers with three difficulty levels, swipe or on-device English voice controls, and three undos per Easy match. | [Repo](https://github.com/error0327/rokid-checkers) |
 | `Apsis Warp Lab` | `RG-series Experiment · Closed Source` | Audio-reactive starfield/cockpit with IMU orientation and parallax for compatible RG-series glasses; signed Community Preview APK, local audio processing, and private application source. | [Repo](https://github.com/ridderek/Apsis-Warp-Releases) · [APKs](https://github.com/ridderek/Apsis-Warp-Releases/releases) |
 | `OpenSQZ Glass / OpenGlass` | `Rokid Sensor App + Local Runtime` | Research platform with a real Rokid Android camera/audio collector, nearby-host multimodal inference, live session recording/replay, and open sensing/runtime resources. | [Repo](https://github.com/OpenSQZ/OpenGlass) |
@@ -322,6 +366,7 @@ Official platform, documentation, tooling, and examples for building AIUI agents
 
 | Project | Type | What it does | Link |
 | --- | --- | --- | --- |
+| `Rokid Nexus` | `Glasses Hub + Android Plugin SDK` | Permanent glasses-side HUD and phone-side plugin platform that renders Android APK plugin activities without a separate glasses APK per plugin. | [Repo](https://github.com/Anezium/Rokid-Nexus) |
 | `HassGlass` | `Home Assistant Bridge` | Design-stage HACS integration that aims to turn Rokid AR Glasses into a local Home Assistant Assist voice and HUD satellite, with notifications, gesture events, and glasses entities. | [Repo](https://github.com/constructorfleet/HassGlass) |
 | `meeting-helper-rokid` | `OpenClaw Bridge App` | Standalone Rokid AI Glasses meeting assistant that streams mic audio over WebSocket to an OpenClaw gateway for transcription, summaries, quick Q&A, and a minimal recording HUD. | [Repo](https://github.com/KeithHello/meeting-helper-rokid) |
 | `openclaw-rokid-glasses` | `Server Bridge` | SSE bridge that adapts Rokid AI App requests to an OpenAI-compatible OpenClaw stack. | [Repo](https://github.com/yi-john-huang/openclaw-rokid-glasses) |
@@ -350,6 +395,8 @@ Projects built around the Chinese Rokid Lingzhu platform. These may not work on 
 
 | Project | Type | What it does | Link |
 | --- | --- | --- | --- |
+| `AIUI 3DoF Spatial Menu` | `AIUI Demo` | Canvas 2D spatial menu using IMU quaternions, perspective projection and gaze dwell selection; rotational tracking only, without SLAM. | [Repo](https://github.com/twinkle10010/aiui-3dof-spatial-menu) |
+| `AIUI ASR Pet Demo` | `AIUI Demo` | Minimal example of direct speech recognition and system wake-word callbacks using a two-page virtual-pet scenario. | [Repo](https://github.com/sengmitnick/aiui-asr-pet-demo) |
 | `Glass3 SDK Demo` | `Glass3 SDK Examples` | Glasses/phone examples for camera capture/sharing, communication, ASR/TTS, device state, industrial vision, and audio/video streaming to a browser through WebRTC. | [Repo](https://github.com/RokidSuuport/glass3_sdk_demo) |
 | `MUKUIL Field Report` | `Glasses + PC + Slack Demo` | Field-reporting demo that sends Rokid photos and optional transcribed voice comments through a PC relay to Slack, then routes thread replies back to the originating glasses. | [Repo](https://github.com/futosh-yamada-mukuil/rokid-scraft-demo-slack-app) |
 | `GlassKit` | `Dev Suite` | Open-source Rokid-first dev suite for building real-time, vision-enabled smart glasses apps. | [Repo](https://github.com/RealComputer/GlassKit) |
@@ -367,6 +414,12 @@ Projects built around the Chinese Rokid Lingzhu platform. These may not work on 
 
 | Project | Type | What it does | Link |
 | --- | --- | --- | --- |
+| `AIUI Mono3D` | `3D Engine` | Monochrome AIUI 3D rendering engine with Canvas and MoonBit/WebAssembly rasterization, articulated models, animation and published device benchmarks. | [Repo](https://github.com/EasonZhu1997/AIUI-Mono3D) |
+| `AIUI Chuzhao3D` | `3D Engine` | Offline Canvas 2D engine for stylized 3D characters and machines using ellipsoid geometry, joint animation and per-pixel visibility; RG2 demonstration documented. | [Repo](https://github.com/1977744311/aiui-chuzhao3d) |
+| `NSH Platform Rokid` | `Rust / WebAssembly Platform` | Community Native Shell platform port for compiling Rust apps to WebAssembly and running them as Rokid AIUI pages; tested in the Ink simulator. | [Repo](https://github.com/JetSquirrel/nsh-platform-rokid) |
+| `Rokid Screen Capture` | `Rokid Glasses + Windows` | ADB-based HUD capture with H.264 and WebCodecs preview, screenshots and recording; author reports up to 60 FPS. | [Repo](https://github.com/JiHanson1/rokid-screen-capture) |
+| `Rokid Remote` | `Developer Tool` | DeepSeek Harness plugin and standalone web console with scrcpy mirroring, device controls and UXR camera/test-mode tooling. | [Repo](https://github.com/FireHappy/rokid-remote) |
+| `Rokid Pioneer` | `Developer Guide` | Multilingual AIUI development and hackathon starter kit with build, test and Agent Store publishing guidance. | [Repo](https://github.com/BreezeLife/rokid-dev-start-kit) |
 | `Kariuss Max Headtracking` | `Rokid Max + Windows` | USB IMU head tracking for Rokid Max on Windows with FreeTrack/TrackIR simulator output, mouse-control mode, calibration, and recenter controls; this targets Max rather than RV101. | [Repo](https://github.com/KhangNguyen1307/Rokid-max-Headtracking) · [Windows download](https://github.com/KhangNguyen1307/Rokid-max-Headtracking/releases) |
 | `rokid-yoda` | `Development Workspace` | RV101/YodaOS-Sprite research notes, CXR SDK documentation, a starter HUD app, and phone/glasses Home Assistant voice-control examples requiring a separate backend. | [Repo](https://github.com/Youfengxu/rokid-yoda) |
 | `EUNG SOFT Web Install` | `Web Installer` | Browser-based WebUSB installer for APK sideloading, plus file upload helpers for apps like EK Reader, TextHome, and EK Word Up. | [Site](https://eung.pe.kr/web-install/) |
