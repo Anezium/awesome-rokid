@@ -187,7 +187,6 @@ Official platform, documentation, tooling, and examples for building AIUI agents
 
 | Project | Type | What it does | Link |
 | --- | --- | --- | --- |
-| `Tesla HUD` | `Glasses App Prototype` | Standalone read-only Tesla speed and battery HUD over BLE without a phone or cloud account; the vehicle display remains primary. | [Repo](https://github.com/ShaBP/rokid-tesla-hud) |
 | `CES Navigator` | `AIUI Navigation Kit` | CES booth search and indoor route-planning source kit with floorplan data and routing logic; targets AIUI 0.21.1. | [Repo](https://github.com/View-Vitality-Inc/rokid-ces-navigator) |
 | `Rokid × Agora Seoul Guide` | `AIUI Travel Guide` | Voice travel guide prototype for Seoul with live captions and camera-based questions about signs and menus. | [Repo](https://github.com/shczhen/rokid-agora-seoul-guide) |
 | `Peak Now` | `AIUI App (Preview)` | Nearby mountain names, approximate bearings, straight-line distances, and elevations from OpenStreetMap, with offline area caching and four languages; direction sensing and physical glasses behavior still need validation. | [Repo](https://github.com/BreezeLife/AIUI-PeakNow) · [AIX preview](https://github.com/BreezeLife/AIUI-PeakNow/releases/tag/v1.0.0-preview.1) |
@@ -214,7 +213,6 @@ Official platform, documentation, tooling, and examples for building AIUI agents
 | `Rokid Video Broadcast` | `Phone + Glasses` | Wi-Fi H.264 and PCM streaming, Android preview, local MP4 recording, WebRTC WHIP broadcasting and remote HUD annotations. | [Repo](https://github.com/jimmie-lai-octoreach/Rokid-Video-Broadcast) |
 | `Rokid Glasses Capture` | `Phone + Glasses` | Synchronized video, microphone and accelerometer/gyroscope collection with phone-side playback and export; needs official SDK dependencies. | [Repo](https://github.com/zhangshenxin618/rokid-glasses-capture) |
 | `RokidPad / RokidEmber` | `RV101 App` | Japanese note editor and Ember room client with Bluetooth keyboard input, offline kana-kanji conversion and document history. | [Repo](https://github.com/toya-mimura/RokidPad) |
-| `Lens Navigator` | `Glasses Browser` | Standalone web browser with head-controlled pointer, touchpad navigation, local dictation and transparent reading mode. | [Repo](https://github.com/error0327/rokid-browser) |
 | `Advance Settings` | `Glasses Utility` | Touchpad-friendly menu for accessing Android system settings and developer options on display-equipped Rokid AI glasses. | [Repo](https://github.com/error0327/rokid-settings) |
 | `Rokid-Tools` | `Glasses Utility` | Standalone RG-glasses utility with Android settings shortcuts, Wi-Fi ADB access and device diagnostics. | [Repo](https://github.com/remorerus/Rokid-Tools) |
 | `Balni R08 Ring` | `Glasses + Phone` | Korean R08 ring control utility with BLE pairing, remappable gestures and phone bridge; incorporates approaches from existing open-source Rokid projects. | [Repo](https://github.com/ssil247-boop/balni-r08-ring) |
